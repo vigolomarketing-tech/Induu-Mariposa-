@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indumentaria y cosmética en Guernica | Indu Mariposa</title>
+<meta name="description" content="Indumentaria para toda la familia y cosmética en Guernica. Mirá el catálogo con precios, armá tu pedido y mandalo por WhatsApp. Envíos gratis en la zona.">
+<meta name="theme-color" content="#E04C8E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Indu Mariposa | Indumentaria y cosmética en Guernica">
+<meta property="og:description" content="Catálogo con precios, pedidos por WhatsApp y envíos gratis en la zona.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:url" content="https://vigolomarketing-tech.github.io/Indu-Mariposa/">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,800;1,600&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Indu Mariposa","description":"Indumentaria para toda la familia y cosmética en Guernica.","telephone":"+5491131786939","address":{"@type":"PostalAddress","streetAddress":"Calle 121 n° 1422","addressLocality":"Guernica","addressRegion":"Buenos Aires","addressCountry":"AR"},"sameAs":["https://instagram.com/induu.mariposaa"]}
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="mariposa" viewBox="0 0 120 100">
+      <path d="M58 50C40 20 12 6 4 22c-6 14 6 30 22 34-10 4-16 14-10 24 8 12 28 6 38-14z" fill="url(#alaA)"/>
+      <path d="M62 50c18-30 46-44 54-28 6 14-6 30-22 34 10 4 16 14 10 24-8 12-28 6-38-14z" fill="url(#alaB)"/>
+      <rect x="58" y="34" width="4" height="40" rx="2" fill="#4B2E83"/>
+    </symbol>
+    <linearGradient id="alaA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C6FFF"/><stop offset="1" stop-color="#9BB0FF"/></linearGradient>
+    <linearGradient id="alaB" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E04C8E"/><stop offset="1" stop-color="#FFB3D4"/></linearGradient>
+  </defs>
+</svg>
+
+<header class="top" id="top">
+  <a class="logo" href="#inicio" aria-label="Indu Mariposa, ir al inicio"><svg class="logo-m"><use href="#mariposa"/></svg> Indu Mariposa</a>
+  <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+  <nav id="nav">
+    <a href="#catalogo">Catálogo</a>
+    <a href="#comprar">Cómo comprar</a>
+    <a href="#envios">Envíos</a>
+    <a href="#donde">Dónde estamos</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="hero-txt reveal">
+    <span class="pill">Guernica · Envíos gratis en la zona</span>
+    <h1>Indumentaria para <em>toda la familia</em> y cosmética</h1>
+    <p>Bodys, ropa y cuidado personal que te hacen sentir bien. Elegí, armá tu pedido y mandalo por WhatsApp.</p>
+    <div class="cta">
+      <a class="btn btn-wa" id="heroWa" href="#" target="_blank" rel="noopener">Pedí por WhatsApp</a>
+      <a class="btn btn-ghost" href="#catalogo">Ver catálogo</a>
+    </div>
+  </div>
+  <div class="hero-vis reveal" id="tilt">
+    <div class="arch"><img src="img/body-violeta.webp" width="900" height="1125" alt="Body violeta con puntilla de Indu Mariposa"></div>
+    <svg class="mariposa m1"><use href="#mariposa"/></svg>
+    <svg class="mariposa m2"><use href="#mariposa"/></svg>
+    <span class="chip c1">Envío gratis en la zona</span>
+    <span class="chip c2">Entregas con Didi 🚗</span>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60C240 120 480 0 720 40s480 80 720 0V120H0z" fill="#fff"/></svg>
+</section>
+
+<section class="destacados" aria-labelledby="tDest">
+  <div class="wrap">
+    <div class="head"><h2 id="tDest">Lo más lindo de la tienda</h2>
+      <div class="arrows"><button id="prev" aria-label="Anterior">‹</button><button id="next" aria-label="Siguiente">›</button></div></div>
+    <div class="carousel" id="carousel"></div>
+  </div>
+</section>
+
+<section class="catalogo" id="catalogo">
+  <div class="wrap">
+    <h2>Catálogo</h2>
+    <p class="sub">Elegí lo que te guste y agregalo a tu pedido.</p>
+    <div class="tools">
+      <div class="chips" id="chips" role="tablist"></div>
+      <input type="search" id="buscar" placeholder="Buscar producto…" aria-label="Buscar producto">
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="vacio" id="vacio" hidden>No encontramos ese producto. Escribinos por WhatsApp y te ayudamos.</p>
+  </div>
+</section>
+
+<section class="comprar" id="comprar">
+  <div class="wrap">
+    <h2>Comprar es muy fácil</h2>
+    <ol class="pasos">
+      <li class="reveal"><b>1</b><h3>Elegí</h3><p>Sumá al pedido lo que te guste del catálogo.</p></li>
+      <li class="reveal"><b>2</b><h3>Mandá el pedido</h3><p>Completás tus datos y se abre WhatsApp con todo listo.</p></li>
+      <li class="reveal"><b>3</b><h3>Recibilo</h3><p>Te lo llevamos gratis por la zona o en una estación de tren.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="envios" id="envios">
+  <div class="wrap duo">
+    <div class="reveal"><h2>Envíos y entregas</h2>
+      <p>Llegamos a donde estés.</p></div>
+    <ul class="cards-env">
+      <li class="reveal"><span>🚚</span><h3>Envío gratis por la zona</h3><p>Guernica y alrededores, sin costo.</p></li>
+      <li class="reveal"><span>🚆</span><h3>Entregas con Didi</h3><p>Nos encontramos en estaciones de tren a través de Didi entregas.</p></li>
+      <li class="reveal"><span>🛍️</span><h3>Retiro por el local</h3><p>Calle 121 n° 1422, Guernica.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="donde" id="donde">
+  <div class="wrap duo">
+    <div class="reveal">
+      <h2>Dónde estamos</h2>
+      <p class="dir" id="dir"></p>
+      <p>Pedidos al privado por WhatsApp o Instagram.</p>
+      <div class="cta">
+        <a class="btn btn-wa" id="dondeWa" href="#" target="_blank" rel="noopener">Escribinos</a>
+        <a class="btn btn-ghost" id="comoLlegar" href="#" target="_blank" rel="noopener">Cómo llegar</a>
+      </div>
+      <a class="ig" id="ig" href="#" target="_blank" rel="noopener"></a>
+    </div>
+    <iframe class="mapa reveal" id="mapa" title="Mapa de Indu Mariposa en Guernica" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+</main>
+
+<footer>
+  <svg class="wave top-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C300 90 600 0 900 40s400 30 540 0V0H0z" fill="#fff"/></svg>
+  <div class="wrap">
+    <p class="flogo"><svg class="logo-m"><use href="#mariposa"/></svg> Indu Mariposa</p>
+    <p>Indumentaria para toda la familia y cosmética · Guernica, Buenos Aires</p>
+    <p><a id="fTel" href="#"></a> · <a id="fIg" href="#" target="_blank" rel="noopener"></a></p>
+    <p class="credit">© <span id="anio"></span> Indu Mariposa · Web hecha por <a href="https://vigolowebstudio.com" target="_blank" rel="noopener">Vigolo Web Studio</a> · <button class="link" id="abrirAdmin">Acceso dueña</button></p>
+  </div>
+</footer>
+
+<div class="fabs">
+  <button class="fab fab-cart" id="fabCart" aria-label="Ver mi pedido">🛒<span id="count" hidden>0</span></button>
+  <a class="fab fab-wa" id="fabWa" href="#" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="#fff" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.800 1.500 5.600 1.500 6.900 0 12.600-5.600 12.600-12.500S22.900 3 16 3zm0 22.900c-1.800 0-3.500-.5-5-1.400l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10.300 10.300 0 0 1-1.600-5.500C5.500 9.700 10.200 5.200 16 5.200s10.500 4.500 10.500 10.300S21.800 25.900 16 25.900zm5.700-7.700c-.3-.2-1.800-.9-2.100-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.500 8.500 0 0 1-4.200-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400s-1 1-1 2.500 1.100 2.900 1.200 3.100c.2.200 2.100 3.300 5.200 4.600 1.900.8 2.700.9 3.600.8.600-.1 1.800-.7 2-1.400.3-.7.300-1.300.2-1.400-.1-.2-.3-.3-.6-.4z"/></svg>
+  </a>
+</div>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-bg" data-close></div>
+  <aside class="drawer-box" role="dialog" aria-label="Mi pedido">
+    <div class="drawer-head"><h2>Mi pedido</h2><button class="x" data-close aria-label="Cerrar">✕</button></div>
+    <div id="items" class="items"></div>
+    <form id="checkout" class="checkout" hidden>
+      <label>Tu nombre<input name="nombre" required autocomplete="name"></label>
+      <label>¿Cómo lo recibís?<select name="entrega" id="entrega"></select></label>
+      <label id="lDir" hidden>Dirección y localidad<input name="direccion" autocomplete="street-address"></label>
+      <label id="lEst" hidden>Estación de tren<input name="estacion" placeholder="Ej: Estación Guernica"></label>
+      <label>Forma de pago<select name="pago" id="pago"></select></label>
+      <label>Aclaraciones (opcional)<input name="notas" placeholder="Talle, color, horario…"></label>
+      <p class="total">Total: <b id="total"></b></p>
+      <button class="btn btn-wa wide" type="submit">Enviar pedido por WhatsApp</button>
+      <p class="mini">Se abre WhatsApp con tu pedido listo. Lo confirmamos por ahí.</p>
+    </form>
+  </aside>
+</div>
+
+<div class="drawer" id="admin" aria-hidden="true">
+  <div class="drawer-bg" data-close></div>
+  <aside class="drawer-box wide-box" role="dialog" aria-label="Panel de administración">
+    <div class="drawer-head"><h2>Panel de administración</h2><button class="x" data-close aria-label="Cerrar">✕</button></div>
+    <div id="adminBody"></div>
+  </aside>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
