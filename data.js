@@ -10,14 +10,6 @@ const CONFIG = {
     claveAdmin: "mariposa", // PENDIENTE CLIENTE: cambiar antes de entregar
   },
 
-  colores: {
-    primario: "#E04C8E",
-    secundario: "#4B2E83",
-    acento: "#4C6FFF",
-    fondo: "#FFF7FB",
-    texto: "#2A1A3D",
-  },
-
   contacto: {
     whatsapp: "5491131786939",
     mensajeWhatsapp: "¡Hola! Vi su web y quería consultar...",
